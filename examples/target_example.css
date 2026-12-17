@@ -1,0 +1,402 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --md-primary: #1a73e8;
+  --md-primary-600: #165fc0;
+  --md-primary-container: #e6f0ff;
+  --md-secondary: #00897b;
+  --md-secondary-container: #d6f7f3;
+  --md-accent: #f9ab00;
+  --md-surface: #ffffff;
+  --md-surface-2: #f6f8fb;
+  --md-surface-3: #eef2f7;
+  --md-outline: rgba(15, 23, 42, 0.16);
+  --md-outline-strong: rgba(15, 23, 42, 0.28);
+  --md-text: #0f172a;
+  --md-text-muted: #475569;
+  --md-danger: #e53935;
+  --md-shadow-1: 0 6px 18px rgba(15, 23, 42, 0.12);
+  --md-shadow-2: 0 10px 26px rgba(15, 23, 42, 0.14);
+  --md-radius: 14px;
+  --md-radius-sm: 10px;
+  --md-radius-pill: 999px;
+  --md-focus: 0 0 0 3px rgba(26, 115, 232, 0.25);
+  --md-bg: radial-gradient(
+    120% 140% at 10% -10%,
+    #ffffff 0%,
+    #f2f6ff 45%,
+    #e9f1f8 100%
+  );
+}
+
+body.default {
+  color: var(--md-text);
+  background: var(--md-bg);
+  font-family: "Manrope", "Noto Sans", sans-serif;
+  font-size: 13px;
+  position: relative;
+  min-height: 100%;
+  --tkv-frame-bg: var(--md-surface);
+  --tkv-frame-border: var(--md-outline);
+  --tkv-frame-shadow: var(--md-shadow-1);
+}
+
+body.default * {
+  font-size: 13px;
+}
+
+body.default #root {
+  position: relative;
+  z-index: 1;
+  animation: tkv-page-in 0.6s ease both;
+}
+
+body.default::before {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  background:
+    radial-gradient(45% 45% at 15% 5%, rgba(26, 115, 232, 0.18), transparent 60%),
+    radial-gradient(35% 35% at 85% 10%, rgba(0, 137, 123, 0.15), transparent 65%),
+    radial-gradient(45% 45% at 80% 85%, rgba(249, 171, 0, 0.12), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body.default::after {
+  content: "";
+  position: fixed;
+  inset: -10% -15% auto -15%;
+  height: 40%;
+  background: linear-gradient(
+    120deg,
+    rgba(26, 115, 232, 0.08),
+    rgba(0, 137, 123, 0.08)
+  );
+  filter: blur(32px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes tkv-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tkv-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.default #root,
+  body.default .tkv-frame,
+  body.default .tkv-labelframe,
+  body.default .tkv-notebook,
+  body.default .tkv-treeview,
+  body.default .tkv-menubutton,
+  body.default .tkv-listbox {
+    animation: none;
+  }
+
+  body.default * {
+    transition: none;
+  }
+}
+
+body.default .tkv-frame,
+body.default .tkv-labelframe,
+body.default .tkv-notebook,
+body.default .tkv-treeview,
+body.default .tkv-listbox,
+body.default .tkv-matplotlib {
+  background: var(--md-surface);
+  border: 1px solid var(--md-outline);
+  border-radius: var(--md-radius);
+  box-shadow: var(--md-shadow-1);
+  animation: tkv-rise 0.6s ease both;
+}
+
+body.default .tkv-labelframe {
+  padding: 14px;
+}
+
+body.default .tkv-labelframe legend {
+  font-weight: 600;
+  color: var(--md-text);
+  letter-spacing: 0.01em;
+}
+
+body.default .tkv-separator {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(15, 23, 42, 0.22),
+    transparent
+  );
+  height: 1px;
+}
+
+body.default .tkv-separator.tkv-vertical {
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    transparent,
+    rgba(15, 23, 42, 0.22),
+    transparent
+  );
+}
+
+body.default .tkv-button,
+body.default .tkv-menubutton-summary {
+  border: 1px solid transparent;
+  border-radius: var(--md-radius-pill);
+  background: linear-gradient(135deg, var(--md-primary), #2f7cf0);
+  color: #ffffff;
+  padding: 8px 16px;
+  font-weight: 600;
+  box-shadow: var(--md-shadow-1);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+body.default .tkv-menubutton-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+body.default .tkv-button:hover,
+body.default .tkv-menubutton-summary:hover {
+  background: linear-gradient(135deg, var(--md-primary-600), #2f7cf0);
+  transform: translateY(-1px);
+  box-shadow: var(--md-shadow-2);
+}
+
+body.default .tkv-button:active,
+body.default .tkv-menubutton-summary:active {
+  transform: translateY(0);
+  box-shadow: var(--md-shadow-1);
+}
+
+body.default .tkv-button:disabled,
+body.default .tkv-menubutton.tkv-disabled .tkv-menubutton-summary {
+  background: var(--md-surface-3);
+  color: var(--md-text-muted);
+  box-shadow: none;
+  border-color: var(--md-outline);
+}
+
+body.default .tkv-menubutton-menu {
+  background: var(--md-surface);
+  border: 1px solid var(--md-outline);
+  border-radius: var(--md-radius-sm);
+  box-shadow: var(--md-shadow-2);
+}
+
+body.default .tkv-menubutton-menu button {
+  border-radius: 8px;
+  padding: 6px 8px;
+  font-weight: 500;
+  color: var(--md-text);
+}
+
+body.default .tkv-menubutton-menu button:hover {
+  background: var(--md-primary-container);
+}
+
+body.default .tkv-entry,
+body.default .tkv-spinbox,
+body.default .tkv-combobox,
+body.default .tkv-optionmenu,
+body.default .tkv-listbox {
+  background: var(--md-surface-2);
+  border: 1px solid var(--md-outline);
+  border-radius: var(--md-radius-sm);
+  padding: 8px 10px;
+  color: var(--md-text);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+body.default .tkv-entry:focus,
+body.default .tkv-spinbox:focus,
+body.default .tkv-combobox:focus,
+body.default .tkv-optionmenu:focus,
+body.default .tkv-listbox:focus {
+  border-color: var(--md-primary);
+  box-shadow: var(--md-focus);
+  background: #ffffff;
+  outline: none;
+}
+
+body.default .tkv-entry:disabled,
+body.default .tkv-spinbox:disabled,
+body.default .tkv-combobox:disabled,
+body.default .tkv-optionmenu:disabled,
+body.default .tkv-listbox:disabled {
+  background: #f1f5f9;
+  color: var(--md-text-muted);
+}
+
+body.default .tkv-combobox,
+body.default .tkv-optionmenu {
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--md-text-muted) 50%),
+    linear-gradient(135deg, var(--md-text-muted) 50%, transparent 50%),
+    linear-gradient(to right, transparent, transparent);
+  background-position:
+    calc(100% - 16px) calc(50% - 3px),
+    calc(100% - 11px) calc(50% - 3px),
+    0 0;
+  background-size: 6px 6px, 6px 6px, 100% 100%;
+  background-repeat: no-repeat;
+  padding-right: 30px;
+}
+
+body.default .tkv-listbox {
+  padding: 6px 8px;
+}
+
+body.default .Custom_dot_TEntry {
+  background: #ffffff;
+  border-color: var(--md-primary);
+  box-shadow: inset 0 0 0 1px rgba(26, 115, 232, 0.18), var(--md-shadow-1);
+}
+
+body.default .tkv-checkbutton,
+body.default .tkv-radiobutton {
+  gap: 10px;
+  font-weight: 500;
+  color: var(--md-text);
+}
+
+body.default .tkv-checkbutton input,
+body.default .tkv-radiobutton input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--md-primary);
+}
+
+body.default .tkv-checkbutton.tkv-alternate input {
+  accent-color: var(--md-accent);
+}
+
+body.default .Switch_dot_TCheckbutton {
+  gap: 12px;
+  font-weight: 600;
+}
+
+body.default .Switch_dot_TCheckbutton input {
+  appearance: none;
+  width: 38px;
+  height: 20px;
+  border-radius: var(--md-radius-pill);
+  background: var(--md-surface-3);
+  position: relative;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: inset 0 0 0 1px var(--md-outline);
+}
+
+body.default .Switch_dot_TCheckbutton input::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: var(--md-radius-pill);
+  background: #ffffff;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.2);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+body.default .Switch_dot_TCheckbutton input:checked {
+  background: var(--md-primary);
+  box-shadow: inset 0 0 0 1px rgba(26, 115, 232, 0.35);
+}
+
+body.default .Switch_dot_TCheckbutton input:checked::before {
+  transform: translateX(18px);
+  background: #ffffff;
+}
+
+body.default .tkv-progressbar {
+  width: 100%;
+  height: 10px;
+  border-radius: var(--md-radius-pill);
+  overflow: hidden;
+  appearance: none;
+}
+
+body.default .tkv-progressbar::-webkit-progress-bar {
+  background: var(--md-surface-3);
+  border-radius: var(--md-radius-pill);
+}
+
+body.default .tkv-progressbar::-webkit-progress-value {
+  background: linear-gradient(90deg, var(--md-secondary), var(--md-primary));
+  border-radius: var(--md-radius-pill);
+}
+
+body.default .tkv-scale {
+  accent-color: var(--md-primary);
+}
+
+body.default .tkv-treeview-table th {
+  background: var(--md-surface-3);
+  color: var(--md-text);
+  font-weight: 600;
+}
+
+body.default .tkv-treeview-table tr:hover {
+  background: var(--md-primary-container);
+}
+
+body.default .tkv-treeview-table tr.tkv-selected {
+  background: rgba(26, 115, 232, 0.18);
+}
+
+body.default .tkv-notebook-tabs {
+  background: linear-gradient(90deg, #f7f9fc, #eef3f8);
+}
+
+body.default .tkv-notebook-tabs button {
+  border-radius: var(--md-radius-pill);
+  color: var(--md-text-muted);
+  font-weight: 600;
+}
+
+body.default .tkv-notebook-tabs button.tkv-active {
+  color: var(--md-primary);
+  border-color: var(--md-outline);
+  box-shadow: var(--md-shadow-1);
+}
+
+body.default .tkv-invalid {
+  border-color: var(--md-danger);
+  outline: 2px solid rgba(229, 57, 53, 0.18);
+}
+
+body.default .tkv-sizegrip {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(15, 23, 42, 0.35),
+    rgba(15, 23, 42, 0.35) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+  border-radius: 4px;
+}

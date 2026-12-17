@@ -1,0 +1,246 @@
+{
+  "viewport": {
+    "height": 753,
+    "width": 1264
+  },
+  "widgets": {
+    "twv-1": {
+      "height": 753.0,
+      "type": "frame",
+      "width": 1264.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "twv-10": {
+      "height": 17.0,
+      "type": "radiobutton",
+      "width": 83.81,
+      "x": 47.0,
+      "y": 554.66
+    },
+    "twv-11": {
+      "height": 17.0,
+      "type": "radiobutton",
+      "width": 83.81,
+      "x": 47.0,
+      "y": 591.66
+    },
+    "twv-12": {
+      "height": 711.0,
+      "type": "frame",
+      "width": 339.72,
+      "x": 350.55,
+      "y": 31.0
+    },
+    "twv-13": {
+      "height": 20.0,
+      "type": "entry",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 32.0
+    },
+    "twv-14": {
+      "height": 20.0,
+      "type": "spinbox",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 72.0
+    },
+    "twv-15": {
+      "height": 18.0,
+      "type": "combobox",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 112.0
+    },
+    "twv-16": {
+      "height": 18.0,
+      "type": "combobox",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 150.0
+    },
+    "twv-17": {
+      "height": 17.0,
+      "type": "menubutton",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 188.0
+    },
+    "twv-18": {
+      "height": 18.0,
+      "type": "optionmenu",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 225.0
+    },
+    "twv-19": {
+      "height": 20.0,
+      "type": "button",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 263.0
+    },
+    "twv-2": {
+      "height": 306.33,
+      "type": "labelframe",
+      "width": 309.55,
+      "x": 21.0,
+      "y": 21.0
+    },
+    "twv-20": {
+      "height": 20.0,
+      "type": "button",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 303.0
+    },
+    "twv-21": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 343.0
+    },
+    "twv-22": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 327.72,
+      "x": 356.55,
+      "y": 382.0
+    },
+    "twv-23": {
+      "height": 721.0,
+      "type": "panedwindow",
+      "width": 562.73,
+      "x": 700.27,
+      "y": 26.0
+    },
+    "twv-24": {
+      "height": 444.75,
+      "type": "frame",
+      "width": 562.73,
+      "x": 700.27,
+      "y": 26.0
+    },
+    "twv-26": {
+      "height": 329.5,
+      "type": "treeview",
+      "width": 550.73,
+      "x": 706.27,
+      "y": 32.0
+    },
+    "twv-27": {
+      "height": 264.25,
+      "type": "frame",
+      "width": 562.73,
+      "x": 700.27,
+      "y": 482.75
+    },
+    "twv-28": {
+      "height": 252.25,
+      "type": "notebook",
+      "width": 550.73,
+      "x": 706.27,
+      "y": 488.75
+    },
+    "twv-29": {
+      "height": 181.25,
+      "type": "frame",
+      "width": 524.73,
+      "x": 719.27,
+      "y": 546.75
+    },
+    "twv-3": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 82.34,
+      "x": 47.0,
+      "y": 58.0
+    },
+    "twv-30": {
+      "height": 16.0,
+      "type": "scale",
+      "width": 235.86,
+      "x": 740.27,
+      "y": 593.56
+    },
+    "twv-31": {
+      "height": 12.0,
+      "type": "progressbar",
+      "width": 120.0,
+      "x": 996.12,
+      "y": 595.56
+    },
+    "twv-32": {
+      "height": 20.0,
+      "type": "label",
+      "width": 137.02,
+      "x": 913.12,
+      "y": 671.19
+    },
+    "twv-33": {
+      "height": 0.0,
+      "type": "frame",
+      "width": 0.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "twv-34": {
+      "height": 0.0,
+      "type": "frame",
+      "width": 0.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "twv-35": {
+      "height": 0.0,
+      "type": "sizegrip",
+      "width": 0.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "twv-4": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 82.34,
+      "x": 47.0,
+      "y": 97.0
+    },
+    "twv-5": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 82.34,
+      "x": 47.0,
+      "y": 136.0
+    },
+    "twv-6": {
+      "height": 19.0,
+      "type": "checkbutton",
+      "width": 82.34,
+      "x": 47.0,
+      "y": 175.0
+    },
+    "twv-7": {
+      "height": 1.0,
+      "type": "separator",
+      "width": 339.55,
+      "x": 21.0,
+      "y": 403.48
+    },
+    "twv-8": {
+      "height": 261.34,
+      "type": "labelframe",
+      "width": 309.55,
+      "x": 21.0,
+      "y": 480.66
+    },
+    "twv-9": {
+      "height": 17.0,
+      "type": "radiobutton",
+      "width": 83.81,
+      "x": 47.0,
+      "y": 517.66
+    }
+  }
+}

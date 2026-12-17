@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "strict": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": false,
+    "types": [],
+    "noEmit": true,
+    "target": "ES2020",
+    "lib": ["ES2020", "DOM"]
+  },
+  "include": [
+    "src/tkwebview/internal/assets/*.js",
+    "src/tkwebview/internal/assets/*.d.ts"
+  ]
+}

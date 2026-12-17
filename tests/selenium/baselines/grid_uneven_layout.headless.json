@@ -1,0 +1,148 @@
+{
+  "viewport": {
+    "height": 750,
+    "width": 1258
+  },
+  "widgets": {
+    "twv-1": {
+      "height": 718.0,
+      "type": "frame",
+      "width": 1226.0,
+      "x": 16.0,
+      "y": 16.0
+    },
+    "twv-10": {
+      "height": 17.0,
+      "type": "label",
+      "width": 122.55,
+      "x": 567.72,
+      "y": 60.0
+    },
+    "twv-11": {
+      "height": 630.0,
+      "type": "frame",
+      "width": 377.33,
+      "x": 440.33,
+      "y": 87.0
+    },
+    "twv-12": {
+      "height": 620.0,
+      "type": "label",
+      "width": 85.83,
+      "x": 445.33,
+      "y": 92.0
+    },
+    "twv-13": {
+      "height": 620.0,
+      "type": "label",
+      "width": 273.5,
+      "x": 539.16,
+      "y": 92.0
+    },
+    "twv-14": {
+      "height": 673.0,
+      "type": "frame",
+      "width": 395.34,
+      "x": 838.66,
+      "y": 53.0
+    },
+    "twv-15": {
+      "height": 17.0,
+      "type": "label",
+      "width": 129.61,
+      "x": 971.52,
+      "y": 60.0
+    },
+    "twv-16": {
+      "height": 630.0,
+      "type": "frame",
+      "width": 377.34,
+      "x": 847.66,
+      "y": 87.0
+    },
+    "twv-17": {
+      "height": 306.0,
+      "type": "label",
+      "width": 179.67,
+      "x": 852.66,
+      "y": 92.0
+    },
+    "twv-18": {
+      "height": 306.0,
+      "type": "label",
+      "width": 179.67,
+      "x": 1040.33,
+      "y": 92.0
+    },
+    "twv-19": {
+      "height": 306.0,
+      "type": "label",
+      "width": 179.67,
+      "x": 852.66,
+      "y": 406.0
+    },
+    "twv-2": {
+      "height": 17.0,
+      "type": "label",
+      "width": 160.44,
+      "x": 548.78,
+      "y": 17.0
+    },
+    "twv-20": {
+      "height": 306.0,
+      "type": "label",
+      "width": 179.67,
+      "x": 1040.33,
+      "y": 406.0
+    },
+    "twv-3": {
+      "height": 687.0,
+      "type": "frame",
+      "width": 1224.0,
+      "x": 17.0,
+      "y": 46.0
+    },
+    "twv-4": {
+      "height": 673.0,
+      "type": "frame",
+      "width": 395.33,
+      "x": 24.0,
+      "y": 53.0
+    },
+    "twv-5": {
+      "height": 17.0,
+      "type": "label",
+      "width": 102.59,
+      "x": 170.36,
+      "y": 60.0
+    },
+    "twv-6": {
+      "height": 630.0,
+      "type": "frame",
+      "width": 377.33,
+      "x": 33.0,
+      "y": 87.0
+    },
+    "twv-7": {
+      "height": 149.0,
+      "type": "label",
+      "width": 367.33,
+      "x": 38.0,
+      "y": 92.0
+    },
+    "twv-8": {
+      "height": 463.0,
+      "type": "label",
+      "width": 367.33,
+      "x": 38.0,
+      "y": 249.0
+    },
+    "twv-9": {
+      "height": 673.0,
+      "type": "frame",
+      "width": 395.33,
+      "x": 431.33,
+      "y": 53.0
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "viewport": {
+    "height": 750,
+    "width": 1258
+  },
+  "widgets": {
+    "twv-1": {
+      "height": 750.0,
+      "type": "frame",
+      "width": 1258.0,
+      "x": 0.0,
+      "y": 0.0
+    },
+    "twv-10": {
+      "height": 20.0,
+      "type": "button",
+      "width": 743.34,
+      "x": 466.66,
+      "y": 305.12
+    },
+    "twv-11": {
+      "height": 315.5,
+      "type": "frame",
+      "width": 765.34,
+      "x": 455.66,
+      "y": 397.5
+    },
+    "twv-12": {
+      "height": 16.0,
+      "type": "scale",
+      "width": 739.34,
+      "x": 468.66,
+      "y": 472.88
+    },
+    "twv-13": {
+      "height": 12.0,
+      "type": "progressbar",
+      "width": 120.0,
+      "x": 466.66,
+      "y": 625.62
+    },
+    "twv-2": {
+      "height": 724.0,
+      "type": "panedwindow",
+      "width": 1232.0,
+      "x": 13.0,
+      "y": 13.0
+    },
+    "twv-3": {
+      "height": 724.0,
+      "type": "frame",
+      "width": 406.66,
+      "x": 13.0,
+      "y": 13.0
+    },
+    "twv-4": {
+      "height": 724.0,
+      "type": "frame",
+      "width": 813.34,
+      "x": 431.66,
+      "y": 13.0
+    },
+    "twv-5": {
+      "height": 17.0,
+      "type": "label",
+      "width": 32.14,
+      "x": 24.0,
+      "y": 24.0
+    },
+    "twv-6": {
+      "height": 679.0,
+      "type": "treeview",
+      "width": 384.66,
+      "x": 24.0,
+      "y": 47.0
+    },
+    "twv-7": {
+      "height": 702.0,
+      "type": "notebook",
+      "width": 791.34,
+      "x": 442.66,
+      "y": 24.0
+    },
+    "twv-8": {
+      "height": 315.5,
+      "type": "frame",
+      "width": 765.34,
+      "x": 455.66,
+      "y": 82.0
+    },
+    "twv-9": {
+      "height": 20.0,
+      "type": "entry",
+      "width": 743.34,
+      "x": 466.66,
+      "y": 154.38
+    }
+  }
+}
